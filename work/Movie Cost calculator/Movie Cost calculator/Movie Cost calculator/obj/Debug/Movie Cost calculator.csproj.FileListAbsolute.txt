@@ -1,0 +1,22 @@
+C:\Users\makou\OneDrive\Desktop\Swic\CIS 180\C#\Movie Cost calculator\Movie Cost calculator\bin\Debug\Movie Cost calculator.exe.config
+C:\Users\makou\OneDrive\Desktop\Swic\CIS 180\C#\Movie Cost calculator\Movie Cost calculator\bin\Debug\Movie Cost calculator.exe
+C:\Users\makou\OneDrive\Desktop\Swic\CIS 180\C#\Movie Cost calculator\Movie Cost calculator\bin\Debug\Movie Cost calculator.pdb
+C:\Users\makou\OneDrive\Desktop\Swic\CIS 180\C#\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie Cost calculator.csproj.AssemblyReference.cache
+C:\Users\makou\OneDrive\Desktop\Swic\CIS 180\C#\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie_Cost_calculator.Form1.resources
+C:\Users\makou\OneDrive\Desktop\Swic\CIS 180\C#\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie_Cost_calculator.Properties.Resources.resources
+C:\Users\makou\OneDrive\Desktop\Swic\CIS 180\C#\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie Cost calculator.csproj.GenerateResource.cache
+C:\Users\makou\OneDrive\Desktop\Swic\CIS 180\C#\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie Cost calculator.csproj.CoreCompileInputs.cache
+C:\Users\makou\OneDrive\Desktop\Swic\CIS 180\C#\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie Cost calculator.exe
+C:\Users\makou\OneDrive\Desktop\Swic\CIS 180\C#\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie Cost calculator.pdb
+C:\Users\makou\OneDrive\Desktop\Swic\CIS 180\C#\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie Cost calculator.exe.config
+C:\Users\sedoi\OneDrive\Desktop\work\Movie Cost calculator\Movie Cost calculator\Movie Cost calculator\bin\Debug\Movie Cost calculator.exe.config
+C:\Users\sedoi\OneDrive\Desktop\work\Movie Cost calculator\Movie Cost calculator\Movie Cost calculator\bin\Debug\Movie Cost calculator.exe
+C:\Users\sedoi\OneDrive\Desktop\work\Movie Cost calculator\Movie Cost calculator\Movie Cost calculator\bin\Debug\Movie Cost calculator.pdb
+C:\Users\sedoi\OneDrive\Desktop\work\Movie Cost calculator\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie Cost calculator.csproj.AssemblyReference.cache
+C:\Users\sedoi\OneDrive\Desktop\work\Movie Cost calculator\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie Cost calculator.exe.config
+C:\Users\sedoi\OneDrive\Desktop\work\Movie Cost calculator\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie_Cost_calculator.Form1.resources
+C:\Users\sedoi\OneDrive\Desktop\work\Movie Cost calculator\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie_Cost_calculator.Properties.Resources.resources
+C:\Users\sedoi\OneDrive\Desktop\work\Movie Cost calculator\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie Cost calculator.csproj.GenerateResource.cache
+C:\Users\sedoi\OneDrive\Desktop\work\Movie Cost calculator\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie Cost calculator.csproj.CoreCompileInputs.cache
+C:\Users\sedoi\OneDrive\Desktop\work\Movie Cost calculator\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie Cost calculator.exe
+C:\Users\sedoi\OneDrive\Desktop\work\Movie Cost calculator\Movie Cost calculator\Movie Cost calculator\obj\Debug\Movie Cost calculator.pdb

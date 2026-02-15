@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ProjectGuid>{3B393721-9222-46FB-A8F1-1F394A9AF7C2}</ProjectGuid>
+  <OutputType>WinExe</OutputType>
+  <RootNamespace>BankCheckFeeApp</RootNamespace>
+  <AssemblyName>BankCheckFeeApp</AssemblyName>
+  <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+  <Reference Include="System" />
+  <Reference Include="System.Core" />
+  <Reference Include="System.Windows.Forms" />
+  <Reference Include="System.Drawing" />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="MainForm.cs" />
+    <Compile Include="MainForm.Designer.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.WinFx.targets" Condition="'$(TargetFrameworkVersion)' == 'v4.0'"/>
+</Project>

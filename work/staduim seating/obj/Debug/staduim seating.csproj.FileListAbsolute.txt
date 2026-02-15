@@ -1,0 +1,11 @@
+C:\Users\sedoi\OneDrive\Desktop\work\staduim seating\bin\Debug\staduim seating.exe.config
+C:\Users\sedoi\OneDrive\Desktop\work\staduim seating\bin\Debug\staduim seating.exe
+C:\Users\sedoi\OneDrive\Desktop\work\staduim seating\bin\Debug\staduim seating.pdb
+C:\Users\sedoi\OneDrive\Desktop\work\staduim seating\obj\Debug\staduim seating.csproj.AssemblyReference.cache
+C:\Users\sedoi\OneDrive\Desktop\work\staduim seating\obj\Debug\staduim_seating.Form1.resources
+C:\Users\sedoi\OneDrive\Desktop\work\staduim seating\obj\Debug\staduim_seating.Properties.Resources.resources
+C:\Users\sedoi\OneDrive\Desktop\work\staduim seating\obj\Debug\staduim seating.csproj.GenerateResource.cache
+C:\Users\sedoi\OneDrive\Desktop\work\staduim seating\obj\Debug\staduim seating.csproj.CoreCompileInputs.cache
+C:\Users\sedoi\OneDrive\Desktop\work\staduim seating\obj\Debug\staduim seating.exe
+C:\Users\sedoi\OneDrive\Desktop\work\staduim seating\obj\Debug\staduim seating.pdb
+C:\Users\sedoi\OneDrive\Desktop\work\staduim seating\obj\Debug\staduim seating.exe.config

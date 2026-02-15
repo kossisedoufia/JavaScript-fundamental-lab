@@ -1,0 +1,11 @@
+C:\Users\sedoi\OneDrive\Desktop\work\collor theme\bin\Debug\collor theme.exe.config
+C:\Users\sedoi\OneDrive\Desktop\work\collor theme\bin\Debug\collor theme.exe
+C:\Users\sedoi\OneDrive\Desktop\work\collor theme\bin\Debug\collor theme.pdb
+C:\Users\sedoi\OneDrive\Desktop\work\collor theme\obj\Debug\collor theme.csproj.AssemblyReference.cache
+C:\Users\sedoi\OneDrive\Desktop\work\collor theme\obj\Debug\collor_theme.Form1.resources
+C:\Users\sedoi\OneDrive\Desktop\work\collor theme\obj\Debug\collor_theme.Properties.Resources.resources
+C:\Users\sedoi\OneDrive\Desktop\work\collor theme\obj\Debug\collor theme.csproj.GenerateResource.cache
+C:\Users\sedoi\OneDrive\Desktop\work\collor theme\obj\Debug\collor theme.csproj.CoreCompileInputs.cache
+C:\Users\sedoi\OneDrive\Desktop\work\collor theme\obj\Debug\collor theme.exe
+C:\Users\sedoi\OneDrive\Desktop\work\collor theme\obj\Debug\collor theme.pdb
+C:\Users\sedoi\OneDrive\Desktop\work\collor theme\obj\Debug\collor theme.exe.config

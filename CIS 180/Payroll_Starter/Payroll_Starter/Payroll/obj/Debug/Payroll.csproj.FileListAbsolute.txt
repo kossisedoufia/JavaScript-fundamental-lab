@@ -1,0 +1,22 @@
+C:\Users\timbr\OneDrive - swic.edu\180\exercise solutions\Payroll_Completed\Payroll\Payroll\bin\Debug\DynamicMovies.exe.config
+C:\Users\timbr\OneDrive - swic.edu\180\exercise solutions\Payroll_Completed\Payroll\Payroll\bin\Debug\DynamicMovies.exe
+C:\Users\timbr\OneDrive - swic.edu\180\exercise solutions\Payroll_Completed\Payroll\Payroll\bin\Debug\DynamicMovies.pdb
+C:\Users\timbr\OneDrive - swic.edu\180\exercise solutions\Payroll_Completed\Payroll\Payroll\obj\Debug\Payroll.csproj.AssemblyReference.cache
+C:\Users\timbr\OneDrive - swic.edu\180\exercise solutions\Payroll_Completed\Payroll\Payroll\obj\Debug\Payroll.csproj.SuggestedBindingRedirects.cache
+C:\Users\timbr\OneDrive - swic.edu\180\exercise solutions\Payroll_Completed\Payroll\Payroll\obj\Debug\DynamicMovies.Form1.resources
+C:\Users\timbr\OneDrive - swic.edu\180\exercise solutions\Payroll_Completed\Payroll\Payroll\obj\Debug\DynamicMovies.Properties.Resources.resources
+C:\Users\timbr\OneDrive - swic.edu\180\exercise solutions\Payroll_Completed\Payroll\Payroll\obj\Debug\Payroll.csproj.GenerateResource.cache
+C:\Users\timbr\OneDrive - swic.edu\180\exercise solutions\Payroll_Completed\Payroll\Payroll\obj\Debug\Payroll.csproj.CoreCompileInputs.cache
+C:\Users\timbr\OneDrive - swic.edu\180\exercise solutions\Payroll_Completed\Payroll\Payroll\obj\Debug\DynamicMovies.exe
+C:\Users\timbr\OneDrive - swic.edu\180\exercise solutions\Payroll_Completed\Payroll\Payroll\obj\Debug\DynamicMovies.pdb
+C:\Users\sedoi\Downloads\Payroll_Starter\Payroll_Starter\Payroll\bin\Debug\DynamicMovies.exe.config
+C:\Users\sedoi\Downloads\Payroll_Starter\Payroll_Starter\Payroll\bin\Debug\DynamicMovies.exe
+C:\Users\sedoi\Downloads\Payroll_Starter\Payroll_Starter\Payroll\bin\Debug\DynamicMovies.pdb
+C:\Users\sedoi\Downloads\Payroll_Starter\Payroll_Starter\Payroll\obj\Debug\Payroll.csproj.AssemblyReference.cache
+C:\Users\sedoi\Downloads\Payroll_Starter\Payroll_Starter\Payroll\obj\Debug\DynamicMovies.Form1.resources
+C:\Users\sedoi\Downloads\Payroll_Starter\Payroll_Starter\Payroll\obj\Debug\DynamicMovies.Properties.Resources.resources
+C:\Users\sedoi\Downloads\Payroll_Starter\Payroll_Starter\Payroll\obj\Debug\Payroll.csproj.GenerateResource.cache
+C:\Users\sedoi\Downloads\Payroll_Starter\Payroll_Starter\Payroll\obj\Debug\Payroll.csproj.CoreCompileInputs.cache
+C:\Users\sedoi\Downloads\Payroll_Starter\Payroll_Starter\Payroll\obj\Debug\DynamicMovies.exe
+C:\Users\sedoi\Downloads\Payroll_Starter\Payroll_Starter\Payroll\obj\Debug\DynamicMovies.pdb
+C:\Users\sedoi\Downloads\Payroll_Starter\Payroll_Starter\Payroll\obj\Debug\DynamicMovies.exe.config

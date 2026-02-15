@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cozy Cup — Order </title>
+<meta name="description" content="Order form / customer survey for Cozy Cup.">
+<meta name="keywords" content="order form, survey, coffee order">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+<div class="brand">
+<img src="cozy-cup.webp" alt="Cozy Cup logo" class="logo">
+<h1>Cozy Cup</h1>
+</div>
+<nav class="main-nav">
+<a href="index.html">Home</a>
+<a href="menu.html">Menu </a>
+<a href="Products.html">Products</a>
+<a href="mailto:orders@cozycup.example">Email Us</a>
+</nav>
+</header>
+
+
+<main class="container">
+<h2>Place an Order </h2>
+
+
+<form action="#" method="post" class="order-form">
+<fieldset class="fs-personal">
+<legend>Personal Information</legend>
+<label for="fname">First name</label>
+<input type="text" id="fname" name="firstname" required>
+
+
+<label for="lname">Last name</label>
+<input type="text" id="lname" name="lastname" required>
+
+
+<label for="email">Email</label>
+<input type="email" id="email" name="email" required>
+
+
+<label for="phone">Phone</label>
+<input type="tel" id="phone" name="phone">
+
+
+<label for="address">Street address</label>
+<input type="text" id="address" name="address">
+</fieldset>
+
+
+<fieldset class="fs-order">
+<legend>Order Details</legend>
+<label>Choose items (check all that apply):</label>
+<label><input type="checkbox" name="item" value="house-roast"> House Roast (12oz)</label>
+<label><input type="checkbox" name="item" value="latte"> Vanilla Latte</label>
+<label><input type="checkbox" name="item" value="mug"> Cozy Cup Mug</label>
+
+
+<p>Pickup or Delivery?</p>
+<label><input type="radio" name="delivery" value="pickup" checked> Pickup</label>
+<label><input type="radio" name="delivery" value="delivery"> Delivery</label>
+<label><input type="radio" name="delivery" value="dinein"> Dine-in</label>
+
+
+<label for="size">Size</label>
+<select id="size" name="size">
+<option value="small">Small</option>
+<option value="medium" selected>Medium</option>
+<option value="large">Large</option>
+</select>
+
+
+<label for="notes">Notes / Special instructions</label>
+<textarea id="notes" name="notes" rows="4"></textarea>
+</fieldset>
+
+
+<div class="form-actions">
+<button type="submit">Submit Order</button>
+<button type="reset">Reset</button>
+</div>
+</form>
+
+
+</main>
+
+
+<footer class="site-footer">
+<p>&copy; 2025 Cozy Cup</p>
+</footer>
+</body>
+</html>

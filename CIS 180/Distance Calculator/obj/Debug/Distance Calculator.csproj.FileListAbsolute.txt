@@ -1,0 +1,11 @@
+C:\Users\sedoi\OneDrive\Desktop\CIS 180\Distance Calculator\bin\Debug\Distance Calculator.exe.config
+C:\Users\sedoi\OneDrive\Desktop\CIS 180\Distance Calculator\bin\Debug\Distance Calculator.exe
+C:\Users\sedoi\OneDrive\Desktop\CIS 180\Distance Calculator\bin\Debug\Distance Calculator.pdb
+C:\Users\sedoi\OneDrive\Desktop\CIS 180\Distance Calculator\obj\Debug\Distance Calculator.csproj.AssemblyReference.cache
+C:\Users\sedoi\OneDrive\Desktop\CIS 180\Distance Calculator\obj\Debug\Distance_Calculator.Form1.resources
+C:\Users\sedoi\OneDrive\Desktop\CIS 180\Distance Calculator\obj\Debug\Distance_Calculator.Properties.Resources.resources
+C:\Users\sedoi\OneDrive\Desktop\CIS 180\Distance Calculator\obj\Debug\Distance Calculator.csproj.GenerateResource.cache
+C:\Users\sedoi\OneDrive\Desktop\CIS 180\Distance Calculator\obj\Debug\Distance Calculator.csproj.CoreCompileInputs.cache
+C:\Users\sedoi\OneDrive\Desktop\CIS 180\Distance Calculator\obj\Debug\Distance Calculator.exe
+C:\Users\sedoi\OneDrive\Desktop\CIS 180\Distance Calculator\obj\Debug\Distance Calculator.pdb
+C:\Users\sedoi\OneDrive\Desktop\CIS 180\Distance Calculator\obj\Debug\Distance Calculator.exe.config
